@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+assets/
+output/
+tickets-qr/
+scripts/*.py

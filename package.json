@@ -1,0 +1,26 @@
+{
+  "name": "nosso-natal",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "tickets": "node scripts/gerar-qr.mjs"
+  },
+  "dependencies": {
+    "html5-qrcode": "^2.3.9",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "styled-components": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.0"
+  }
+}
